@@ -1,1 +1,1 @@
-Welcome to the pip wiki!
+Welcome to the Pip wiki!
