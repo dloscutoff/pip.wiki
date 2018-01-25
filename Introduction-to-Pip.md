@@ -6,11 +6,11 @@ Welcome to Pip! This introduction will guide you through the basic features of t
 
 ## How to Run Pip
 
-The easiest way to run Pip code is at Try It Online (http://tio.run/nexus/pip). Use the Code section for the program, Input for stdin, and Arguments for command-line args. Most of the examples here will come with TIO links.
+The easiest way to run Pip code is at Try It Online (https://tio.run/#pip). Use the Code section for the program, Input for stdin, and Arguments for command-line args. Most of the examples here will come with TIO links.
 
 Try It Online does have some limitations; for example, it force-halts programs that take too long. To run Pip from the command line, get a local copy of the repository and follow the instructions in the [Readme](https://github.com/dloscutoff/pip).
 
-The function `pip` in the `pip.py` file can be used to invoke the interpreter. Called without arguments, it starts an interactive session; given a string, it executes it as Pip code. I find this method particularly useful for running Pip from Idle; conceivably, you could also `import pip` and run Pip code from within a Python program.
+The function `pip` in the `pip.py` file can be used to invoke the interpreter. Called without arguments, it starts an interactive session; given a string, it executes it as Pip code. I find this method particularly useful for running Pip from Python's Idle editor; conceivably, you could also `import pip` and run Pip code from within a Python program.
 
 ## First Programs
 
@@ -54,7 +54,7 @@ Assign values to variables using `:`, the assignment operator.
 
 Outputs `42`, followed by `14`. ([TIO](http://pip.tryitonline.net/#code=eDo0MiBQeCB4LzM&input=))
 
-`:` can also be combined with any other operator to form a compute-and-assign operator: `x+:3` adds `3` to the value of `x`, `x*:2` doubles `x`, etc. This works with unary and ternary operators too: `-:x` negates the value of `x`. Pip also has the `++` and `--` operators for increment and decrement, though C programmers should note that these can only be used as prefix operators: `++x` but not `x++`.
+`:` can also be combined with any other operator to form a compute-and-assign operator: `x+:3` adds `3` to the value of `x`, `x*:2` doubles `x`, etc. This works with unary and ternary operators too: `-:x` negates the value of `x`. Pip also has the `++` and `--` operators for increment and decrement, though C programmers should note that these can only be used as prefix operators: `++x`, but **not** `x++`.
 
 Most variables in Pip are preinitialized to useful values: `i` is `0`, `o` is `1`, `s` is space, `x` is the empty string, etc. As long as you don't overwrite the particular variable that you need, you can use `x` in place of `""`, `h` for `100`, and so forth. A full list of [predefined variables](https://github.com/dloscutoff/pip/blob/master/Documentation/Pre-defined%20variables.md) is in the documentation.
 
@@ -76,7 +76,7 @@ The variables `q` and `r` behave differently from other variables.
 
 Each time the variable `q` is referenced, it reads and returns a line of input from stdin. It cannot be assigned to.
 
-Each time the variable `r` is referenced, it returns a random number between 0 and 1. Assigning to `r` sets the seed for the random number generator.
+Each time the variable `r` is referenced, it returns a random floating-point number between 0 and 1. Assigning to `r` sets the seed for the random number generator.
 
 ## Control Flow
 
