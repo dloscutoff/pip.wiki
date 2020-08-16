@@ -147,7 +147,7 @@ By default, the output format of Lists is to concatenate all items together: `["
 
 - `-n`: separate with newlines ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LW4))
 - `-s`: separate with spaces ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LXM))
-- `-p`: repr: wraps List in square brackets, separates items with semicolons, and takes the repr of each item ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LXA))
+- `-p`: repr: wrap List in square brackets, separate items with semicolons, and take the repr of each item ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LXA))
 - `-l`: separate items of outermost List with newlines, but concatenate all nested Lists ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LWw))
 - `-S`: separate items of outermost List with newlines, but space-separate all nested Lists ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LVM))
 - `-P`: separate items of outermost List with newlines, but take the repr of each item ([TIO](http://pip.tryitonline.net/#code=WyJhYmMiIFsxMjMgJyFdXQ&input=&args=LVA))
