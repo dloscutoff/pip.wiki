@@ -1,0 +1,1 @@
+Written by @dloscutoff and @razetime. Do show us your Pip programs at [Stack Exchange Chat](https://chat.stackexchange.com/rooms/240/the-nineteenth-byte)!
