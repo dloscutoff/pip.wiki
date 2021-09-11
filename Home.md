@@ -1,6 +1,6 @@
 # Welcome to the Pip wiki!
 
-Pip is a concise, imperative programming language designed for code golf. This wiki gives a tutorial on how to program and golf in Pip. For the full reference documentation, visit [dloscutoff.github.io/pip](https://dloscutoff.github.io/pip/).
+Pip is a concise, imperative programming language designed for code golf. This wiki gives a tutorial on how to program and golf in Pip. For the full reference documentation, visit [dloscutoff.github.io/pipdoc](https://dloscutoff.github.io/pipdoc/).
 
 <sup>The tutorial is currently under construction, so please forgive any sawdust or stray nails sticking out. :)<sup>
 
