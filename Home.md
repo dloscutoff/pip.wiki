@@ -6,3 +6,4 @@ The tutorial is still under construction, so please forgive any sawdust or stray
 
 1. [Getting started](https://github.com/dloscutoff/pip/wiki/1.-Getting-started)
 1. [Operator basics](https://github.com/dloscutoff/pip/wiki/2.-Operator-basics)
+1. [Variables and control flow](https://github.com/dloscutoff/pip/wiki/3.-Variables-and-control-flow)
