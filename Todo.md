@@ -31,3 +31,23 @@ Applying an operator to two functions results in a function that applies that op
 ([ATO](https://ato.pxeger.com/run?1=m724ILNgwYKlpSVpuhaL47WdICyoAEwCAA))
 
 It should be clear now why some operators can't be used in lambda expressions. If I write `_:5`, I'm assigning the value 5 to the variable `_`, the same as if I wrote `f:5` or `x:5`. If I write `P_`, I'm printing the function `{a}`. If you want to use non-lambda-compatible operators in a function, you'll still need the curly-brace form. Similarly, if you need multiple expressions, loops, or if statements, you'll have to use curly braces.
+
+-----
+
+The **map-unpack** operator `MU` applies a function to the items of an iterable, but it unpacks each item (which must be an iterable itself) into separate arguments before passing it to the function. Suppose we have a list of Cartesian coordinate pairs (*x*, *y*), and we want to calculate each point's distance from the origin √(*x*<sup>2</sup> + *y*<sup>2</sup>). If we use `M`, our function will receive each pair as a single argument, `a`, and we'll have to do some indexing to get the values out:
+
+    {RT(a@0**2+a@1**2)}M[[1 0][-4 3][5 12]]
+
+([TIO](https://tio.run/##K8gs@P@/OihEwyFRS8tIO9HBEEhp1vpGRxsqGMRG65ooGMdGmyoYGsXG/v//X7cAAA))
+
+Using `MU`, each pair is unpacked as two separate arguments, `a` and `b`, which we can use directly:
+
+    {RT(a**2+b**2)}MU[[1 0][-4 3][5 12]]
+
+([TIO](https://tio.run/##K8gs@P@/OihEI1FLy0g7CUho1vqGRkcbKhjERuuaKBjHRpsqGBrFxv7//1@3AAA))
+
+I've written this example as a curly-brace function to make it easier to see what the arguments are. We can also write it as a lambda expression; remember that `_` stands for the first argument and `B` for the second:
+
+    RT(_**2+B**2)MU[[1 0][-4 3][5 12]]
+
+([TIO](https://tio.run/##K8gs@P8/KEQjXkvLSNsJSGj6hkZHGyoYxEbrmigYx0abKhgaxcb@//9ftwAA))
