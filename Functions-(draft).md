@@ -80,9 +80,9 @@ The function `_+42` is exactly equivalent to `{a+42}`, but two bytes shorter. ([
 
 The function `_+a` adds its argument to the program's first command-line argument. `a` still has its top-level value because it's not inside curly braces. ([ATO](https://ato.pxeger.com/run?1=m724ILNgwYKlpSVpuhbLNeK1ExVMNSE8qOCyaCVDA6VYKA8A))
 
-### Lambdas: the simple explanation
+### Writing lambdas
 
-To write a lambda expression, proceed as if you were writing a single-expression function, but use `_` for the first argument (in place of `a`) and `B` for the second argument (in place of `b`). Then simply leave off the curly braces. Local variables evaluate to whatever value they have in the surrounding scope.
+To create a lambda expression, proceed as if you were writing a single-expression function, but use `_` for the first argument (in place of `a`) and `B` for the second argument (in place of `b`). Then simply leave off the curly braces. Local variables evaluate to whatever value they have in the surrounding scope.
 
 Not all operators can be used in a lambda expression, but many can. Here's a function that checks whether the maximum element of a list is greater than the length of the list:
 
@@ -92,7 +92,7 @@ Not all operators can be used in a lambda expression, but many can. Here's a fun
 
 The [precedence table](https://dloscutoff.github.io/pipdoc/precedence) has a column that indicates whether each operator can be used in a lambda expression. In general, the only ones that can't are 1) operators that typically take functions as arguments and 2) very low-precedence operators like logic, assignment, and output operators.
 
-If you want a fuller explanation of lambda expressions, [click here](https://github.com/dloscutoff/pip/wiki/Todo#lambdas-behind-the-scenes).
+That's all you need to know to use lambda expressions. If you want a fuller explanation of how they actually work, [click here](https://github.com/dloscutoff/pip/wiki/Todo#lambdas-behind-the-scenes).
 
 ## Operators for Functional Programming
 
@@ -176,24 +176,6 @@ The **double-map** operator `MM` ("map-map") maps at the second level: it applie
     _WR':MM["Hello""beautiful""world"]
 
 Now, instead of each string being wrapped in colons, each *character* in each string is wrapped in colons. ([TIO](https://tio.run/##K8gs@P8/PjxI3crXN1rJIzUnJ19JKSk1sbQkM600R0mpPL8oJ0Up9v///7oFAA))
-
-The **map-unpack** operator `MU` applies a function to the items of an iterable, but it unpacks each item (which must be an iterable itself) into separate arguments before passing it to the function. Suppose we have a list of Cartesian coordinate pairs (*x*, *y*), and we want to calculate each point's distance from the origin √(*x*<sup>2</sup> + *y*<sup>2</sup>). If we use `M`, our function will receive each pair as a single argument, `a`, and we'll have to do some indexing to get the values out:
-
-    {RT(a@0**2+a@1**2)}M[[1 0][-4 3][5 12]]
-
-([TIO](https://tio.run/##K8gs@P@/OihEwyFRS8tIO9HBEEhp1vpGRxsqGMRG65ooGMdGmyoYGsXG/v//X7cAAA))
-
-Using `MU`, each pair is unpacked as two separate arguments, `a` and `b`, which we can use directly:
-
-    {RT(a**2+b**2)}MU[[1 0][-4 3][5 12]]
-
-([TIO](https://tio.run/##K8gs@P@/OihEI1FLy0g7CUho1vqGRkcbKhjERuuaKBjHRpsqGBrFxv7//1@3AAA))
-
-I've written this example as a curly-brace function to make it easier to see what the arguments are. We can also write it as a lambda expression; remember that `_` stands for the first argument and `B` for the second:
-
-    RT(_**2+B**2)MU[[1 0][-4 3][5 12]]
-
-([TIO](https://tio.run/##K8gs@P8/KEQjXkvLSNsJSGj6hkZHGyoYxEbrmigYx0abKhgaxcb@//9ftwAA))
 
 The **map-pairs** operator `MP` applies a function to each pair of adjacent items in an iterable, passing the two items as arguments `a` and `b`. For example, a [triangular number](https://en.wikipedia.org/wiki/Triangular_number) is half the product of two consecutive integers. To calculate the first nine triangular numbers, we can apply `MP` to a Range:
 
