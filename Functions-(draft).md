@@ -1,6 +1,6 @@
 # Functional Programming in Pip
 
-Although Pip is an imperative language, it also borrows some ideas from functional programming. Functions in Pip are first-class objects; they can be assigned to variables, used in expressions, and placed in lists. Pip has a set of operators that apply functions in various ways; often, such a functional approach to a problem is more concise than the equivalent imperative approach.
+Although Pip is an imperative language, it also borrows some ideas from functional programming. Functions in Pip are first-class objects; they can be assigned to variables, used in expressions, and placed in lists. Pip has a set of operators that apply functions in various ways. A functional approach to a problem is often golfier than an imperative approach.
 
 ## Defining and Calling Functions
 
