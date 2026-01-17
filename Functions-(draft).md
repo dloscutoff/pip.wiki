@@ -171,23 +171,29 @@ Again, the result is always a List.
 
 Besides `M`, there are several other operators that perform some kind of map, all of which are two-letter operators that start with `M`. We'll just cover a few here:
 
-The **double-map** operator `MM` ("map-map") maps at the second level: it applies a function to the items of the items of an iterable, returning a List of Lists of results. Let's revisit an earlier example:
+#### Double map
+
+The double-map operator `MM` ("map-map") maps at the second level: it applies a function to the items of the items of an iterable, returning a List of Lists of results. Let's revisit an earlier example:
 
     _WR':MM["Hello""beautiful""world"]
 
-Now, instead of each string being wrapped in colons, each *character* in each string is wrapped in colons. ([TIO](https://tio.run/##K8gs@P8/PjxI3crXN1rJIzUnJ19JKSk1sbQkM600R0mpPL8oJ0Up9v///7oFAA))
+We've replaced `M` with `MM`. Now, instead of each string being wrapped in colons, each *character* in each string is wrapped in colons. ([ATO](https://ato.pxeger.com/run?1=m724ILNgwYKlpSVpuhY3leLDg9StfH2jlTxSc3LylZSSUhNLSzLTSnOUlMrzi3JSlGIhKqEalkUr6RYoxUJ5AA))
 
-The **map-pairs** operator `MP` applies a function to each pair of adjacent items in an iterable, passing the two items as arguments `a` and `b`. For example, a [triangular number](https://en.wikipedia.org/wiki/Triangular_number) is half the product of two consecutive integers. To calculate the first nine triangular numbers, we can apply `MP` to a Range:
+#### Map pairs
+
+The map-pairs operator `MP` applies a function to each pair of adjacent items in an iterable, passing the two items as arguments `a` and `b`. For example, a [triangular number](https://en.wikipedia.org/wiki/Triangular_number) is half the product of two consecutive integers. To calculate the first nine triangular numbers, we can apply `MP` to a Range:
 
     (_*B)/2MP,t
 
-The function calculates `(0*1)/2`, `(1*2)/2`, `(2*3)/2`, and so on. ([TIO](https://tio.run/##K8gs@P9fI17LSVPfyDdAp@T///@6BQA))
+The function calculates `(0*1)/2`, `(1*2)/2`, `(2*3)/2`, and so on. ([ATO](https://ato.pxeger.com/run?1=m724ILNgwYKlpSVpuharNeK1nDT1jXwDdEogIlCJZdFKugVKsVAeAA))
 
-Sometimes you don't want your map results in a List. The **map-sum** and **map-join** operators, `MS` and `MJ` give a couple of other options: sum of results and results joined into a string, respectively. For example, to sum the ASCII codes of the characters in a string:
+#### Map sum and map join
+
+Sometimes you don't want your map results in a List. The map-sum and map-join operators, `MS` and `MJ`, give a couple of other options: sum of results and results joined into a string, respectively. For example, to sum the ASCII codes of the characters in a string:
 
     A_MS"Pip"
 
-([TIO](https://tio.run/##K8gs@P/fMd43WCkgs0Dp////ugUA))
+([ATO](https://ato.pxeger.com/run?1=m724ILNgwYKlpSVpuhYrHeN9g5UCMguUIHyo8LJoJd0CpVgoDwA))
 
 -----
 
