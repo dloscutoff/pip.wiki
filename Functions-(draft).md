@@ -129,7 +129,7 @@ The `M` operator is right-associative, which means we can map one function, then
 
     _.'*X_M#_Mg
 
-The above code parses as `(_.'*X_)M((#_)Mg)`. The first map (`#_`) takes the length of every number in the command-line args; the second map (`_.'*X_`) concatenates each length with a number of asterisks equal to the length. ([ATO](https://ato.pxeger.com/run?1=m724ILNgWbSSboFS7IKlpSVpuhar4_XUtSLifZXjfdMhIlCJzdFKiUnJKUo6SqlpQCI9IxOuBwA))
+The above code parses as `(_.'*X_)M((#_)Mg)`. The first map (`#_`) takes the length of every command-line argument; the second map (`_.'*X_`) concatenates each length with a number of asterisks equal to the length. ([ATO](https://ato.pxeger.com/run?1=m724ILNgWbSSboFS7IKlpSVpuhar4_XUtSLifZXjfdMhIlCJzdFKiUnJKUo6SqlpQCI9IxOuBwA))
 
 ### Filter
 
@@ -154,6 +154,14 @@ As with map, the result is always a List.
     _@(#_//2)M%#_FIg
 
 The program filters `g` on `%#_`, keeping the strings with odd lengths (since *n* mod 2 is truthy if *n* is odd and falsey if *n* is even). To the remaining list, it then maps `_@(#_//2)`: index into each item (`_@`) at the index that is the length of the item int-divided by 2 (`#_//2`). ([ATO](https://ato.pxeger.com/run?1=m724ILNgWbSSboFS7IKlpSVpuhbr4x00lOP1jTR9VZXj3TzTIaJQyZuG0UoVSjpKHqk5Ofk6CuX5RTkpikC-saGJoaklkOHo5OzkCKQ1qqNt7GJrNeHGAgA))
+
+#### Unary filter
+
+Removing falsey values from a list is a common use case. You could filter on the identity function `_`, but there's also a unary version of `FI` that does exactly that:
+
+    FIg
+
+([ATO](https://ato.pxeger.com/run?1=m724ILNgWbSSboFS7IKlpSVpuhaL3TzTISyowE2FaCVDJR0FJWMQYQAiTIzgTF1TuE4A))
 
 ### Sort by key function
 
