@@ -1,8 +1,6 @@
-# Functional Programming in Pip
-
 Although Pip is an imperative language, it also borrows some ideas from functional programming. Functions in Pip are first-class objects; they can be assigned to variables, used in expressions, and placed in lists. Pip has a set of operators that apply functions in various ways. A functional approach to a problem is often golfier than an imperative approach.
 
-## Defining and Calling Functions
+## Defining and calling functions
 
 A function can be defined by enclosing any number of statements in curly braces. For example, `{Fi,5Pi"abc"}` is a function that prints the numbers 0 through 4 and returns the string `"abc"` every time it is called. Functions in Pip are anonymous, although they can be assigned to a variable if need be.
 
@@ -62,7 +60,7 @@ But to drive home the point about recursion not being the shortest way to do thi
 
 So main-program recursion is not a strategy you'll employ often. But it's still a nice [trick](https://codegolf.stackexchange.com/a/63173/16766) to keep in your toolbox.
 
-## Lambda Expressions
+## Lambda expressions
 
 So far, we've seen how to define a function using curly braces.
 
@@ -94,7 +92,7 @@ The [precedence table](https://dloscutoff.github.io/pipdoc/precedence) has a col
 
 That's all you need to know to use lambda expressions. If you want a fuller explanation of how they actually work, [click here](https://github.com/dloscutoff/pip/wiki/Todo#lambdas-behind-the-scenes).
 
-## Operators for Functional Programming
+## Operators for functional programming
 
 I mentioned above that some operators take functions as their arguments. These operators--map, filter, and a few others--are the main reason to use functions in Pip. Using a map operator with a lambda expression and a list-formatting flag is usually shorter than the equivalent for loop. For example, if we want to print each character in an input string followed by its character code:
 
